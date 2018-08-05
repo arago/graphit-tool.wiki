@@ -39,7 +39,7 @@ A subclass of [Request's Session object](http://docs.python-requests.org/en/mast
 
 #### `request(method, resource, params=None, data=None)`
 
-Make a HTTP request to `path` using `method`. Returns a [requests.Response](http://docs.python-requests.org/en/master/api/#requests.Response) object.
+Make a HTTP request to `resource` using `method`. Returns a [requests.Response](http://docs.python-requests.org/en/master/api/#requests.Response) object.
 
 ##### Parameters:
 - **`method`:** A `str` containing the HTTP method (GET, POST, PUT, DELETE etc.) to be used in the request.
