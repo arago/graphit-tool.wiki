@@ -18,6 +18,8 @@ Returns an authentication handler that can be passed to a `GraphitSession`. It w
 	- `True`: Validate the certificate against the operating system's keychain.
 	- `False`: Do not validate the certificate.
 
+# Low–level graph operations
+
 ## `class graphit.GraphitSession`
 
 A subclass of [Request's Session object](http://docs.python-requests.org/en/master/user/advanced/#session-objects), implementing all low–level HIRO Graph operations.
