@@ -137,3 +137,16 @@ for i in range(10):
 for item in session.query('+\/Key:"<SOMETHING_UNIQUE>"', query_type="vertices"):
 	session.connect("ogit/uses", in_id=item["ogit/_id"], out_id=store["ogit/_id"])
 ```
+
+### Preview: Prettier ElasticSearch Queries
+
+```python
+# Instead of
+session.query('+ogit\/_type:"ogit\/Automation\/KnowledgeItem"', query_type="vertices")
+
+# you can use the EESQuery class:
+q = graphit.EESQuery('+ogit/_type:"ogit/Automation/KnowledgeItem"')
+session.query(q)
+
+# no need for all these backslashes
+```
