@@ -134,7 +134,6 @@ for i in range(10):
 
 # Perform an ElasticSearchQuery that should find (only) these 10 DataObjects and iterate
 # over the results, connecting them to the DataStore with the "ogit/uses" verb
-q = graphit.EESQuery('+/Key:"<SOMETHING_UNIQUE>"')
-for item in session.query(q):
+for item in session.query('+/Key:"<SOMETHING_UNIQUE>"', query_type="vertices"):
 	session.connect("ogit/uses", in_id=item["ogit/_id"], out_id=store["ogit/_id"])
 ```
