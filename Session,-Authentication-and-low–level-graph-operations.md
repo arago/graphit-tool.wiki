@@ -121,7 +121,7 @@ print(store["ogit/_id"])
 > `cjkck3wm8uai9yd33iq6d5sl4`
 
 ```python
-print(session.get("/cjkck3wm8uai9yd33iq6d5sl4")
+print(session.get("/cjkck3wm8uai9yd33iq6d5sl4"))
 ```
 > `{"ogit/_id": "cjkck3wm8uai9yd33iq6d5sl4", "ogit/_type": "ogit/BusinessProcess/DataStore", "ogit/_owner": "arago.de", "ogit/_created-on": "1533475059312", "ogit/_creator": "arago.de", "ogit/_creator-app": "graphit-tool", "ogit/_graphtype": "vertex", "ogit/_is-deleted": "false", "ogit/_modified-by": "arago.de", "ogit/_modified-by-app": "graphit-tool", "ogit/_modified-on": "1533475079615", "ogit/_v": "2", "ogit/_version": "2.19.0.287", "/someAttribute": "some value", "/anotherAttribute": "another value"}`
 
@@ -151,12 +151,12 @@ session.query(q)
 # no need for all these backslashes
 ```
 
-:heavy_exclamation_mark: Please not that the query string is not passed as a list, anymore.
+:heavy_exclamation_mark: Please note that the query string is not passed as a list, anymore:
 
 ```python
 # Before:
 EESQuery(['a querystring', 'another querystring'], operation="OR")
 
-# New signature:
+# Now:
 EESQuery('a querystring', 'another querystring', operation="OR")
 ```
