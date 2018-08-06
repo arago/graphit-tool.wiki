@@ -150,3 +150,13 @@ session.query(q)
 
 # no need for all these backslashes
 ```
+
+:heavy_exclamation_mark: Please not that the query string is not passed as a list, anymore.
+
+```python
+# Before:
+EESQuery(['a querystring', 'another querystring'], operation="OR")
+
+# New signature:
+EESQuery('a querystring', 'another querystring', operation="OR")
+```
