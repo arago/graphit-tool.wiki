@@ -20,7 +20,7 @@ Working with Nodes (Vertices), Attachments and Timeseries.
 
 ## [Engine API](https://github.com/arago/graphit-tool/wiki/Engine-API)
 
-Working with KnowledgeItems and AutomationIssues
+Working with Knowledge Items and Automation Issues.
 
 - [`class graphit.KnowledgeItem`](https://github.com/arago/graphit-tool/wiki/Engine-API#class-graphitknowledgeitem)
 - [`class graphit.AutomationIssue`](https://github.com/arago/graphit-tool/wiki/Engine-API#class-graphitautomationissue)
