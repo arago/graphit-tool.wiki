@@ -36,4 +36,4 @@ Loads the vertex with the respective `ogit/_id` from the HIRO Graph and creates 
   Needs to contain at least `ogit/_type`!
 
 ##### Exceptions:
-- **`GraphitError(session, status, error, message)`:** See [https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#exceptions](Session, Authentication and low–level graph operations)
+- **`GraphitError(session, status, error, message)`:** See [Session, Authentication and low–level graph operations](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#exceptions)
