@@ -7,9 +7,9 @@
 
 #### [Node API](https://github.com/arago/graphit-tool/wiki/Node-API)
 
-##### [`class graphit.GraphitNode`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitgraphitnode)
+##### [`graphit.GraphitNode`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitgraphitnode)
 
 #### [Exceptions](https://github.com/arago/graphit-tool/wiki/Exceptions)
 
-##### [`class graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status_code-message)
-##### [`class graphit.WSO2Error`](https://github.com/arago/graphit-tool/wiki/Exceptions#wso2error)
+##### [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status_code-message)
+##### [`graphit.WSO2Error`](https://github.com/arago/graphit-tool/wiki/Exceptions#wso2error)
