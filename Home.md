@@ -13,7 +13,7 @@ How to get an authentication token and perform general REST operations.
 
 Working with Graph Nodes (vertices).
 
-# [`class graphit.GraphitNode`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitgraphitnode)
+- [`class graphit.GraphitNode`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitgraphitnode)
 
 ## [Exceptions](https://github.com/arago/graphit-tool/wiki/Exceptions)
 
