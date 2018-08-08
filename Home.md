@@ -19,5 +19,5 @@ Working with Graph Nodes (vertices).
 
 Exceptions that can be raised.
 
-- [`GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status_code-message)
-- [`WSO2Error`](https://github.com/arago/graphit-tool/wiki/Exceptions#wso2error)
+- [`class graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status_code-message)
+- [`class graphit.WSO2Error`](https://github.com/arago/graphit-tool/wiki/Exceptions#wso2error)
