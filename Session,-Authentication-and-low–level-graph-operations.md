@@ -18,6 +18,11 @@ Returns an authentication handler that can be passed to a `GraphitSession`. It w
 	- `True`: Validate the certificate against the operating system's keychain.
 	- `False`: Do not validate the certificate.
 
+##### Exceptions:
+- [`graphit.WSO2Error`](https://github.com/arago/graphit-tool/wiki/Exceptions)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
 #### `token` (@property)
 
 Returns the access token
