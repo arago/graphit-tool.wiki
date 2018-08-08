@@ -102,7 +102,7 @@ Parameters:
 
 Perform a query.
 
-Parameters:
+##### Parameters:
 - **query:** An object who's string representation `str(query)` is a valid query string for the chosen query type.
 - **query_type:** The type of the Query, one of `vertices` (ElasticSearch), `gremlin`, `verb` or `ids`. Can be omitted if `query` is one of the specialized query classes `EESQuery`, `GremlinQuery`, `VerbQuery` or `IDQuery`.
 - **limit:** Only return the first `limit` results, `int`.
