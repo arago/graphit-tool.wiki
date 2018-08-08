@@ -104,7 +104,7 @@ Perform a query.
 
 Parameters:
 - **query:** An object who's string representation `str(query)` is a valid query string for the chosen query type.
-- **query_type:** The type of the Query, one of `vertices` (ElasticSearch), 'gremlin', 'verb' or 'ids'. Can be omitted if `query` is one of the specialized query classes `EESQuery`, `GremlinQuery`, `VerbQuery` or `IDQuery`.
+- **query_type:** The type of the Query, one of `vertices` (ElasticSearch), `gremlin`, `verb` or `ids`. Can be omitted if `query` is one of the specialized query classes `EESQuery`, `GremlinQuery`, `VerbQuery` or `IDQuery`.
 - **limit:** Only return the first `limit` results, `int`.
 - **offset:** Skip the first `offset` number of results, `int`.
 - **fields:** `list` of fields/attributes to return. If set to `None` (default), all attributes will be returned.
@@ -114,6 +114,10 @@ Parameters:
 - [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
 - [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
 - [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
+#### `__str__()`
+
+Returns a `str` of format `"GraphIT at <BASE_URL>"`.
 
 ## Examples
 
