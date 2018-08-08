@@ -50,6 +50,8 @@ Make a HTTP request to `resource` using `method`. Returns a [requests.Response](
 
 ##### Exceptions:
 - [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
 
 > The following methods are wrappers around `request` to make the most common operations more convenient. Their accepted parameters are the same as for `request` and in case of errors they raise the same Exceptions.
 > All of these methods used the `json()` method of [requests.Response](http://docs.python-requests.org/en/master/api/#requests.Response) to decode the response's body.
