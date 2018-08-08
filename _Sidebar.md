@@ -7,6 +7,13 @@
 #### [Node API](https://github.com/arago/graphit-tool/wiki/Node-API)
 - [`GraphitNode`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitgraphitnode)
 
+##-- [Query API](https://github.com/arago/graphit-tool/wiki/Query-API)
+
+- [`EESQuery`](https://github.com/arago/graphit-tool/wiki/Query-API#class-graphiteesquery)
+- [`GremlinQuery`](https://github.com/arago/graphit-tool/wiki/Query-API#class-graphitgremlinquery)
+- [`VerbQuery`](https://github.com/arago/graphit-tool/wiki/Query-API#class-graphitverbquery)
+- [`IDQuery`](https://github.com/arago/graphit-tool/wiki/Query-API#class-graphitidquery)
+
 #### [Exceptions](https://github.com/arago/graphit-tool/wiki/Exceptions)
 - [`GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status_code-message)
 - [`WSO2Error`](https://github.com/arago/graphit-tool/wiki/Exceptions#wso2error)
