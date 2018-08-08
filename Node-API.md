@@ -145,3 +145,6 @@ Get a `str` containing the JSON representation of the `GraphitNode`.
 
 ##### Parameters:
 - **pretty_print:** Insert line breaks and indentation.
+
+##### Exceptions:
+- [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError) If you set an attribute to a non–JSON–serializable value and call `json()` afterwards.
