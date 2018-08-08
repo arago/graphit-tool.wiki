@@ -9,7 +9,7 @@ Creates a new `GraphitNode` object from `data`.
 ##### Parameters:
 - **session:** An instance of `graphit.GraphitSession`
 - **data:** A `dict` (or `dict`-like) object with the node's attributes as key–value–pairs.
-  Needs to contain at least `ogit/_type`!
+  Needs to contain at least `ogit/_type` or `ogit/_id`!
 
 ##### Exceptions:
 
