@@ -17,7 +17,7 @@ Creates a new `GraphitNode` object from `data`.
 
 None
 
-#### `from_graph(session, ogit_id)`
+#### `from_graph(session, ogit_id)` (@classmethod)
 
 Loads the vertex with the respective `ogit/_id` from the HIRO Graph and creates a new `GraphitNode` object with that data.
 
