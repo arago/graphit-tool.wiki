@@ -49,14 +49,7 @@ Make a HTTP request to `resource` using `method`. Returns a [requests.Response](
 - **`data`:** Any JSON–serializable object, will be sent in the body of the request.
 
 ##### Exceptions:
-- **`GraphitError(session, status, error, message)`:** In case of a connection error or when the operation returns any of the 4xx or 5xx HTTP status codes, a `graphit.GraphitError` Exception will be raised.
-
-	It has the following properties:
-	- **`session`:** The `GraphitSession` where the Exception was raised.
-	- **`status`:** In case of a HTTP error, the `int` status code that was returned, `0` otherwise.
-	- **`error`:** The original Exception, e.g. `requests.exceptions.HTTPError` or 		`requests.exceptions.ConnectionError`
-	- **`message`:** A `str` containing the error message GraphIT returned in its answer, if any, `None` 
-		otherwise.
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
 
 > The following methods are wrappers around `request` to make the most common operations more convenient. Their accepted parameters are the same as for `request` and in case of errors they raise the same Exceptions.
 > All of these methods used the `json()` method of [requests.Response](http://docs.python-requests.org/en/master/api/#requests.Response) to decode the response's body.
