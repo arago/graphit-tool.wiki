@@ -70,9 +70,23 @@ Equivalent to: `request('DELETE', resource).json()`
 
 #### `connect(ogit_type, in_id, out_id)`
 
+Create an edge between two nodes identified by `in_id` and `out_id`.
+
 #### `create(ogit_type, data)`
 
-#### `query(query, limit=-1, offset=0, fields=None, count=False)`
+Create a new Vertex of type `ogit/_type` with data `data`.
+
+#### `query(query, query_type=None, limit=-1, offset=0, fields=None, count=False)`
+
+Perform a query.
+
+Parameters:
+- **query:** An object who's string representation `str(query)` is a valid query string for the chosen query type.
+- **query_type:** The type of the Query, one of `vertices` (ElasticSearch), 'gremlin', 'verb' or 'ids'.
+- **limit:** Only return the first `limit` results, `int`.
+- **offset:** Skip the first `offset` number of results, `int`.
+- **fields:** `list` of fields/attributes to return. If set to `None` (default), all attributes will be returned.
+- **count:** Don't return the actual results, only the number of results, `bool`
 
 ## Examples
 
