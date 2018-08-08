@@ -76,6 +76,15 @@ Create an edge between two nodes identified by `in_id` and `out_id`.
 
 Create a new Vertex of type `ogit/_type` with data `data`.
 
+Parameters:
+- **ogit_type:** Type of the new vertex.
+- **data:** A `dict` or dict-like object with the vertex data as key–value–pairs. Must not include `ogit/_id`.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
 #### `query(query, query_type=None, limit=-1, offset=0, fields=None, count=False)`
 
 Perform a query.
@@ -87,6 +96,11 @@ Parameters:
 - **offset:** Skip the first `offset` number of results, `int`.
 - **fields:** `list` of fields/attributes to return. If set to `None` (default), all attributes will be returned.
 - **count:** Don't return the actual results, only the number of results, `bool`
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
 
 ## Examples
 
