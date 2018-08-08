@@ -6,6 +6,8 @@
 
 #### [Node API](https://github.com/arago/graphit-tool/wiki/Node-API)
 - [`GraphitNode`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitgraphitnode)
+- [`Attachment`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitattachment)
+- [`Timeseries`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphittimeseries)
 
 #### [Query API](https://github.com/arago/graphit-tool/wiki/Query-API)
 
