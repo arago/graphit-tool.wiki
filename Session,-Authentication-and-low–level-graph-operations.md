@@ -18,6 +18,14 @@ Returns an authentication handler that can be passed to a `GraphitSession`. It w
 	- `True`: Validate the certificate against the operating system's keychain.
 	- `False`: Do not validate the certificate.
 
+#### `token` (@property)
+
+Returns the access token
+
+#### `__str__()`
+
+Returns a `str` of format `"Token <TOKEN> expires in <N> seconds."`
+
 # Low–level graph operations
 
 ## `class graphit.GraphitSession`
