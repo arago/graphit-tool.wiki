@@ -12,7 +12,7 @@ How to get authenticated and perform general REST operations.
 
 ## [Node API](https://github.com/arago/graphit-tool/wiki/Node-API)
 
-Working with Nodes (Vertices), Attachments and Timeseries.
+Working with Graph Nodes (Vertices), Attachments and Timeseries.
 
 - [`class graphit.GraphitNode`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitgraphitnode)
 - [`class graphit.Attachment`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitattachment)
