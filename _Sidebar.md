@@ -2,6 +2,7 @@
 
 #### [Session, Authentication and low–level graph operations](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations)
 - [`WSO2AuthClientCredentials`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitwso2authclientcredentials)
+- [`WSO2AuthUserCredentials`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitwso2authusercredentials)
 - [`GraphitSession`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitgraphitsession)
 
 #### [Node API](https://github.com/arago/graphit-tool/wiki/Node-API)
