@@ -12,11 +12,19 @@ Creates a new `GraphitNode` object from `data`.
   Needs to contain at least `ogit/_type`!
 
 ##### Exceptions:
-- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+
+None
 
 #### `from_graph(session, ogit_id)`
 
 Loads the vertex with the respective `ogit/_id` from the HIRO Graph and creates a new `GraphitNode` object with that data.
+
+##### Parameters:
+- **session:** An instance of `graphit.GraphitSession`
+- **ogit_id:** A `str` containing the `ogit/_id` of an existing node in the HIRO Graph.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
 
 #### `create(owner=None)`
 
