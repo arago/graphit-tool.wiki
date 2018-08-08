@@ -25,6 +25,8 @@ Loads the vertex with the respective `ogit/_id` from the HIRO Graph and creates 
 
 ##### Exceptions:
 - [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
 
 #### `create(owner=None)`
 
