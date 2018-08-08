@@ -15,6 +15,15 @@ Working with Graph Nodes (vertices).
 
 - [`class graphit.GraphitNode`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitgraphitnode)
 
+## [Query API](https://github.com/arago/graphit-tool/wiki/Query-API)
+
+Querying the Graph.
+
+- [`class graphit.EESQuery`](https://github.com/arago/graphit-tool/wiki/Query-API#class-graphiteesquery)
+- [`class graphit.GremlinQuery`](https://github.com/arago/graphit-tool/wiki/Query-API#class-graphitgremlinquery)
+- [`class graphit.VerbQuery`](https://github.com/arago/graphit-tool/wiki/Query-API#class-graphitverbquery)
+- [`class graphit.IDQuery`](https://github.com/arago/graphit-tool/wiki/Query-API#class-graphitidquery)
+
 ## [Exceptions](https://github.com/arago/graphit-tool/wiki/Exceptions)
 
 Exceptions that can be raised.
