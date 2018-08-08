@@ -10,6 +10,11 @@
 - [`Attachment`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitattachment)
 - [`Timeseries`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphittimeseries)
 
+#### [Engine API](https://github.com/arago/graphit-tool/wiki/Engine-API)
+
+- [`KnowledgeItem`](https://github.com/arago/graphit-tool/wiki/Engine-API#class-graphitknowledgeitem)
+- [`AutomationIssue`](https://github.com/arago/graphit-tool/wiki/Engine-API#class-graphitautomationissue)
+
 #### [Query API](https://github.com/arago/graphit-tool/wiki/Query-API)
 
 - [`EESQuery`](https://github.com/arago/graphit-tool/wiki/Query-API#class-graphiteesquery)
