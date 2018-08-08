@@ -4,7 +4,7 @@ Welcome to the graphit-tool wiki!
 
 ## [Session, Authentication and low–level graph operations](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations)
 
-How to get an authenticated and perform general REST operations.
+How to get authenticated and perform general REST operations.
 
 - [`class graphit.WSO2AuthClientCredentials`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitwso2authclientcredentials)
 - [`class graphit.GraphitSession`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitgraphitsession)
