@@ -1,5 +1,7 @@
 ## `class graphit.GraphitNode`
 
+Working with Graph Nodes (a.k.a. Vertices).
+
 ### Public API
 
 #### `__init__(session, data)`
@@ -30,20 +32,116 @@ Loads the vertex with the respective `ogit/_id` from the HIRO Graph and creates 
 
 #### `create(owner=None)`
 
-#### `connect(ogit_type, other_node)`
+Create the corresponding vertex in the HIRO Graph. If the node data includes an `ogit/_owner` attribute (or the `owner` parameter is used) and that owner does not exist in the HIRO Graph, yet, it will be created as well, as `ogit/Organization`.
+
+##### Parameters:
+- **owner:** Override the `ogit/_owner` attribute.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
+#### `connect(ogit_type, other_node, reverse=False)`
+
+Create an Edge of type `ogit_type` from this node to another instance of `GraphitNode`.
+
+##### Parameters:
+- **reverse:** Reverse the direction of the Edge, it will be directed from the other node to this node.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
 
 #### `update()`
 
-#### `pull()`
+Update the node in the HIRO Graph.
+
+##### Parameters:
+None.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
 
 #### `push(replace=True, owner=None)`
 
+Update or create the node in the HIRO Graph. If `replace` is true
+
+##### Parameters:
+- **replace:** `bool`, if `True`, the existing node will be replaced by the new data, meaning: all attributes that are in the Vertex in the HIRO Graph but not in the `GraphitNode`, will be deleted.
+- **owner:** Override the `ogit/_owner` attribute.
+
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
+#### `pull()`
+
+Update the `GraphitNode` instance with the latest data from the HIRO Graph.
+
+##### Parameters:
+None.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
 #### `delete()`
+
+Delete the corresponding Vertex in the HIRO Graph.
+
+##### Parameters:
+None.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
 
 #### `get_attr(attr)`
 
+Get the value of the attribute `attr`, if it exists, `None` otherwise.
+
+##### Parameters:
+- **attr:** A `str` containing the name of the attribute to get the value of.
+
+##### Exceptions:
+None.
+
 #### `set_attr(attr, value)`
+
+Set the value of the attribute `attr` to `value` and update the Vertex in the HIRO Graph.
+
+##### Parameters:
+- **attr:** A `str` containing the name of the attribute to set.
+- **value:** A `str` containing the value the attribute should be set to.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
 
 #### `del_attr(attr)`
 
+Remove the attribute `attr` from the `GraphitNode` and update the Vertex in the HIRO Graph.
+
+##### Parameters:
+- **attr:** A `str` containing the name of the attribute to delete.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
 #### `json(pretty_print=False)`
+
+Get a `str` containing the JSON representation of the `GraphitNode`.
+
+##### Parameters:
+- **pretty_print:** Insert line breaks and indentation.
