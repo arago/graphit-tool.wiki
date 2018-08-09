@@ -44,7 +44,10 @@ tbd
 ### Build and execute an ElasticSearch query
 
 ```python
-q1 = graphit.EESQuery('ogit/_type:"ogit/BusinessProcess/DataObject"', 'ogit/_owner:"arago.de"')
+q1 = graphit.EESQuery(
+  'ogit/_type:"ogit/BusinessProcess/DataObject"',
+  'ogit/_owner:"arago.de"'
+)
 print(q1)
 ```
 > `( ogit\/_type:"ogit\/BusinessProcess\/DataObject" AND ogit\/_owner:"arago.de" )`
