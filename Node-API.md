@@ -158,7 +158,7 @@ Subclass of `graphit.GraphitNode` to handle binary Attachments. Supports all met
 
 #### `get_content()`
 
-Get the binary content of the attachment.
+Get the binary content of the attachment, returns `bytes`.
 
 ##### Exceptions:
 - [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
@@ -170,7 +170,7 @@ Get the binary content of the attachment.
 Set the binary content of the attachment.
 
 ##### Parameters:
-- **content:** Byte string or file descriptor.
+- **content:** The raw binary content to upload as `bytes`.
 
 ##### Exceptions:
 - [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
