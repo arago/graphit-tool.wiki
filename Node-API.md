@@ -148,3 +148,41 @@ Get a `str` containing the JSON representation of the `GraphitNode`.
 
 ##### Exceptions:
 - [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError) If you set an attribute to a non–JSON–serializable value and call `json()` afterwards.
+
+
+
+
+
+
+
+## `class graphit.Timeseries`
+
+Subclass of `graphit.GraphitNode` to handle Timeseries. Supports all methods of `GraphitNode` plus these additional ones:
+
+### Public API
+
+#### `get_values(start=None, end=None)`
+
+Get the values of a Timeseries. Returns a [generator](https://realpython.com/introduction-to-python-generators/) which will yield the actual results.
+
+##### Parameters:
+- **start:** An `int`
+- **end:** An `int`
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
+#### `put_values(values, size=None)`
+
+Add values to a Timeseries.
+
+##### Parameters:
+- **values:** An `int`
+- **size:** An `int` or `None`. In case of an `int`, the list of values is split into chunks of `size` and each chunk
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
