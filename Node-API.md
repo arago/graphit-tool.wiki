@@ -179,7 +179,19 @@ Get the values of a Timeseries. Returns a [generator](https://realpython.com/int
 Add values to a Timeseries.
 
 ##### Parameters:
-- **values:** A `list` of `dict`s containing timeseries entries: `[{'timestamp': <TIMESTAMP1>, 'value': "<VALUE1>"}, {'timestamp': <TIMESTAMP2>, 'value': "<VALUE2>"}, ...]`
+- **values:** A `list` of `dict`s containing timeseries entries:
+  ```
+  [
+    {
+      'timestamp': <TIMESTAMP1>,
+      'value': "<VALUE1>"
+    }, 
+    {
+      'timestamp': <TIMESTAMP2>,
+      'value': "<VALUE2>"
+    }
+  ]
+  ```
 - **size:** An `int` or `None`. In case of an `int`, the list of values is split into chunks of `size` and each chunk is written to the graph in a separate request.
 
 ##### Exceptions:
