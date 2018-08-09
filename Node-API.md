@@ -44,10 +44,10 @@ Create the corresponding vertex in the HIRO Graph. If the node data includes an 
 
 #### `connect(ogit_type, other_node, reverse=False)`
 
-Create an Edge of type `ogit_type` from this node to another instance of `GraphitNode`.
+Create an Edge of type `ogit_type` from another instance of `GraphitNode` to this node.
 
 ##### Parameters:
-- **reverse:** Reverse the direction of the Edge, it will be directed from the other node to this node.
+- **reverse:** Reverse the direction of the Edge, it will be directed from this node to the other node.
 
 ##### Exceptions:
 - [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
