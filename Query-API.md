@@ -38,3 +38,19 @@ tbd
 ## `class graphit.IDQuery`
 
 tbd
+
+## Examples
+
+### Build and execute an ElasticSearch query
+
+```python
+q = graphit.EESQuery('ogit/_type:"ogit/BusinessProcess/DataObject"', 'ogit/_owner:"arago.de"')
+print(q)
+```
+> `( ogit\/_type:"ogit\/BusinessProcess\/DataObject" AND ogit\/_owner:"arago.de" )`
+
+```python
+q.append('ogit/_modified-on:[now-7d TO now]')
+print(q)
+```
+> `( ogit\/_type:"ogit\/BusinessProcess\/DataObject" AND ogit\/_owner:"arago.de" AND ogit\/_modified\-on:[now\-7d TO now] )`
