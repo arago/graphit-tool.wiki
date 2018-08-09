@@ -18,12 +18,14 @@ Working with Graph Nodes (Vertices), Attachments and Timeseries.
 - [`class graphit.Attachment`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphitattachment)
 - [`class graphit.Timeseries`](https://github.com/arago/graphit-tool/wiki/Node-API#class-graphittimeseries)
 
+<!---
 ## [Engine API](https://github.com/arago/graphit-tool/wiki/Engine-API)
 
 Working with Knowledge Items and Automation Issues.
 
 - [`class graphit.KnowledgeItem`](https://github.com/arago/graphit-tool/wiki/Engine-API#class-graphitknowledgeitem)
 - [`class graphit.AutomationIssue`](https://github.com/arago/graphit-tool/wiki/Engine-API#class-graphitautomationissue)
+--->
 
 ## [Query API](https://github.com/arago/graphit-tool/wiki/Query-API)
 
