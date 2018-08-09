@@ -6,7 +6,7 @@ An authentication handler for [Requests](http://docs.python-requests.org/en/mast
 
 ### Public API
 
-#### `__init__(baseurl=None, client=None, verify=True)`
+#### `__init__(baseurl, client, verify=True)`
 
 Returns an authentication handler that can be passed to a `GraphitSession`. It will get a Token from WSO2, include it in every request as header `_TOKEN` and renew it automatically if it is about to expire.
 
