@@ -7,7 +7,7 @@ Create complex ElasticSearch queries.
 #### `__init__(*clauses, operation='AND')`
 
 ##### Parameters:
-- **`\*clauses:`** Arbitrary number of query clauses, either a `str` containing a valid ElasticSearch query string or another instance of `EESQuery`.
+- **`*clauses:`** Arbitrary number of query clauses, either a `str` containing a valid ElasticSearch query string or another instance of `EESQuery`.
 - **operation:** The logical operation by that the clauses should be linked, one of `"AND"` (default), `"OR"` or `"NOT"`.
 
 #### `append(*clauses)`
@@ -15,7 +15,7 @@ Create complex ElasticSearch queries.
 Add additional clauses to an existing Query.
 
 ##### Parameters:
-- **`\*clauses:`** Arbitrary number of query clauses, either a `str` containing a valid ElasticSearch query string or another instance of `EESQuery`.
+- **`*clauses:`** Arbitrary number of query clauses, either a `str` containing a valid ElasticSearch query string or another instance of `EESQuery`.
 
 #### `clear()`
 
