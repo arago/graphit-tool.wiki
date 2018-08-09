@@ -8,7 +8,7 @@ Create complex ElasticSearch queries.
 
 ##### Parameters:
 - **`*clauses:`** Arbitrary number of query clauses, either a `str` containing a valid ElasticSearch query string or another instance of `EESQuery`.
-- **operation:** The logical operation by that the clauses should be linked, one of `"AND"` (default), `"OR"` or `"NOT"` (in case of multiple clause, 'NOT' will be translated to `NOT ( clause1 OR clause2 OR ...)`)
+- **operation:** The logical operation by that the clauses should be linked, one of `"AND"` (default), `"OR"` or `"NOT"` (in case of multiple clause, `"NOT"` will be translated to `NOT ( clause1 OR clause2 OR ...)`)
 
 #### `append(*clauses)`
 
