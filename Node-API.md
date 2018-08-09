@@ -150,10 +150,32 @@ Get a `str` containing the JSON representation of the `GraphitNode`.
 - [`ValueError`](https://docs.python.org/3/library/exceptions.html#ValueError) If you set an attribute to a non–JSON–serializable value and call `json()` afterwards.
 
 
+## `class graphit.Attachment`
 
+Subclass of `graphit.GraphitNode` to handle binary Attachments. Supports all methods of `GraphitNode` plus these additional ones:
 
+### Public API
 
+#### `get_content()`
 
+Get the binary content of the attachment.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
+#### `put_content(content)`
+
+Set the binary content of the attachment.
+
+##### Parameters:
+- **content:** Byte string or file descriptor.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions#graphiterrorsession-status-error-message)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
 
 ## `class graphit.Timeseries`
 
