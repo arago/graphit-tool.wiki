@@ -29,11 +29,29 @@ Render the `EESQuery` object, returns the final query string as `str`, so it can
 
 ## `class graphit.GremlinQuery`
 
-tbd
+Create Gremlin queries. Returns a `graphit.GremlinQuery` instance that can be passed to `graphit.GraphitSession.query()`.
+
+### Public API
+
+#### `__init__(root, query=None)`
+
+##### Parameters:
+- **`root`:** Starting point of the graph traversal, a `str` containing a valid `ogit/_id`.
+- **`query`:** A `str` containing a valid Gremlin query string.
 
 ## `class graphit.VerbQuery`
 
-tbd
+Create a simple "verb" query that returns the nodes that are connected to a certain node by a specific verb. Returns a `graphit.VerbQuery` instance that can be passed to `graphit.GraphitSession.query()`.
+
+### Public API
+
+#### `__init__(root, verb, ogit_types=None, direction='both')`
+
+##### Parameters:
+- **`root`:** Starting point of the query, a `str` containing a valid `ogit/_id`.
+- **`verb`:** A `str`containing a valid `ogit/_type` for verbs/edges.
+- **`ogit_types`:** A `list` (or other iterable) of `str` containing a valid `ogit/_type` for nodes/vertices. Limits the result set to nodes of these types.
+- **`direction`:** One of `"in"`, `"out"` or `"both"` (default), return only nodes that are connected by incoming or outgoing edges or return all connected nodes, respectively.
 
 ## `class graphit.IDQuery`
 
