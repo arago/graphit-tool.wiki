@@ -16,7 +16,8 @@ Add additional clauses to an existing Query.
 
 ##### Parameters:
 - **`*clauses:`** Arbitrary number of query clauses, either a `str` containing a valid ElasticSearch query string or another instance of `EESQuery`.
-  :exclamation: Opposed to the direct use of `graphit.GraphitSession.query()`, there is no need to escape characters like `/`, in fact that would lead to an invalid query.
+
+  ⚠️ Opposed to the direct use of `graphit.GraphitSession.query()`, there is no need to escape characters like `/`, in fact that would lead to an invalid query.
 
 #### `clear()`
 
