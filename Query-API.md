@@ -55,7 +55,14 @@ Create a simple "verb" query that returns the nodes that are connected to a cert
 
 ## `class graphit.IDQuery`
 
-tbd
+Create a Multi-ID query. Returns a `graphit.IDQuery` instance that can be passed to `graphit.GraphitSession.query()`.
+
+### Public API
+
+#### `__init__(*node_ids)`
+
+##### Parameters:
+- **`*node_ids`:** Arbitrary number of `str` containing an `ogit/_id`.
 
 ## Examples
 
@@ -83,6 +90,32 @@ print(q2)
 > `( ogit\/_id:"cjkmq4st02xseyd33qkutr6ut" OR ( ogit\/_type:"ogit\/BusinessProcess\/DataObject" AND ogit\/_owner:"arago.de" AND ogit\/_modified\-on:[now\-7d TO now] ) )`
 
 ```python
-for item in session.query(q2):
+for item in session.query(q2, limit=1000, fields=['ogit/_id', '/MyCustomAttribute']):
+  do_something(item)
+```
+
+### Run a Gremlin query
+
+```python
+q3 = graphit.GremlinQuery(
+  root="cjkmq4st02xseyd33qkutr6ut",
+  query="inE('ogit/uses').has('ogit/_out-type', 'ogit/BusinessProcess/DataObject').outV()"
+)
+
+for item in session.query(q3):
+  do_something(item)
+```
+
+### Run a Verb query
+
+```python
+q4 = graphit.VerbQuery(
+  root="cjkmq4st02xseyd33qkutr6ut",
+  verb="ogit/uses",
+  ogit_types=["ogit/Business/DataObject"],
+  direction="in"
+)
+
+for item in session.query(q4):
   do_something(item)
 ```
