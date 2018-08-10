@@ -1,6 +1,6 @@
 ## `class graphit.EESQuery`
 
-Create complex ElasticSearch queries.
+Create complex ElasticSearch queries. Returns a `graphit.EESQuery` instance that can be passed to `graphit.GraphitSession.query()` or used as a sub–clause in another query.
 
 ### Public API
 
@@ -99,7 +99,7 @@ for item in session.query(q2, limit=1000, fields=['ogit/_id', '/MyCustomAttribut
 ```python
 q3 = graphit.GremlinQuery(
   root="cjkmq4st02xseyd33qkutr6ut",
-  query="inE('ogit/uses').has('ogit/_out-type', 'ogit/BusinessProcess/DataObject').outV()"
+  query="inE('ogit/uses').has('ogit/_out-type','ogit/BusinessProcess/DataObject').outV()"
 )
 
 for item in session.query(q3):
