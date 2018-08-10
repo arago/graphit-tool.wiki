@@ -10,6 +10,12 @@ How to get authenticated and perform general REST operations.
 - [`class graphit.WSO2AuthUserCredentials`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitwso2authusercredentials)
 - [`class graphit.GraphitSession`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitgraphitsession)
 
+### Examples
+- [Create a Session](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#create-a-session)
+- [Create and update a vertex](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#create-and-update-a-vertex-of-type-ogitbusinessprocessdatastore)
+- [Get a vertex from the graph](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#get-a-vertex-from-the-graph)
+- [Run an ElasticSearch query and connect all results to the DataStore](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#run-an-elasticsearch-query-and-connect-all-results-to-the-datastore)
+
 ## [Node API](https://github.com/arago/graphit-tool/wiki/Node-API)
 
 Working with Graph Nodes (Vertices), Attachments and Timeseries.
