@@ -100,7 +100,7 @@ Parameters:
 
 #### `query(query, query_type=None, limit=-1, offset=0, fields=None, count=False)`
 
-Perform a query. Returns a [generator](https://realpython.com/introduction-to-python-generators/) which will yield the actual results.
+Perform a query. Returns a [generator](https://realpython.com/introduction-to-python-generators/) which will yield `dict`s representing the quer results. You can process them directly or pass them to the `graphit.GraphitNode` constructor in order to get `graphit.GraphitNode` instances to work with.
 
 ##### Parameters:
 - **query:** An object who's string representation `str(query)` is a valid query string for the chosen query type.
