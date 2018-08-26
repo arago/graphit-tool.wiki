@@ -158,9 +158,20 @@ Returns a `str` of format `"GraphIT at <BASE_URL>"`.
 ```python
 import graphit
 
+# HIRO 5, HIRO 6.0 Beta
 auth = graphit.WSO2AuthClientCredentials(
 	"https://example-iam.ai-projects.co:9443",
 	client = ("<CLIENT_ID>", "<CLIENT_SECRET>"),
+	verify=False
+)
+
+# HIRO 6.0 RC0 and newer
+auth = graphit.GraphitAppAuth(
+	"https://example-graph.ai-projects.co:9443", # Caution, authentication uses the HIRO Graph API now, too!
+	client_id = "<CLIENT_ID>", 
+        client_secret = "<CLIENT_SECRET>",
+        username = "<USERNAME>",
+        password = "<PASSWORD>",
 	verify=False
 )
 
