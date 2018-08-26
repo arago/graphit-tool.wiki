@@ -13,8 +13,8 @@ pip install git+https://github.com/arago/graphit-tool@library
 How to get authenticated and perform general REST operations.
 
 - [`class graphit.GraphitAppAuth`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitgraphitappauth)
-- [`class graphit.WSO2AuthClientCredentials`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitwso2authclientcredentials)
-- [`class graphit.WSO2AuthUserCredentials`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitwso2authusercredentials)
+- [`class graphit.WSO2AuthClientCredentials`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitwso2authclientcredentials) (deprecated)
+- [`class graphit.WSO2AuthUserCredentials`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitwso2authusercredentials) (deprecated)
 - [`class graphit.GraphitSession`](https://github.com/arago/graphit-tool/wiki/Session,-Authentication-and-low–level-graph-operations#class-graphitgraphitsession)
 
 ## [Node API](https://github.com/arago/graphit-tool/wiki/Node-API)
