@@ -167,7 +167,8 @@ auth = graphit.WSO2AuthClientCredentials(
 
 # HIRO 6.0 RC0 and newer
 auth = graphit.GraphitAppAuth(
-	"https://example-graph.ai-projects.co:9443", # Caution, authentication uses the HIRO Graph API now, too!
+        # Caution, authentication uses the HIRO Graph API now, too!
+	"https://example-graph.ai-projects.co:8443",
 	client_id = "<CLIENT_ID>", 
         client_secret = "<CLIENT_SECRET>",
         username = "<USERNAME>",
