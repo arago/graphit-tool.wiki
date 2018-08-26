@@ -1,6 +1,38 @@
 # Authentication
 
+⚠️ HIRO Version 6.0 RC0 and newer support only `graphit.GraphitAppAuth`, `graphit.WSO2AuthClientCredentials` and `graphit.WSO2AuthUserCredentials` are deprecated!
+
+❗️  `graphit.GraphitAppAuth` works mostly like `graphit.WSO2AuthUserCredentials`, the main difference is that `baseurl` has to point to the HIRO Graph API's URL, not WSO2's.
+
+## `class graphit.GraphitAppAuth`
+
+An authentication handler for [Requests](http://docs.python-requests.org/en/master/user/authentication/#new-forms-of-authentication) that implements the OAuth2 *Password* [OAuth2](https://oauth.net/2/) grant type.
+
+### Public API
+
+#### `__init__(baseurl, client_id, client_secret, username, password, verify=True)`
+
+Returns an authentication handler that can be passed to a `GraphitSession`. It will get an authentication Token, include it in every request as header `_TOKEN` and renew it automatically if it is about to expire.
+
+##### Parameters:
+- **baseurl:** A `str` containing the base URL of the HIRO Graph API, including port.
+- **client_id:** A `str`'s containing the OAuth2 ClientID.
+- **client_secret:** A `str`'s containing the OAuth2 ClientSecret.
+- **username:** A `str`'s containing the account name of the user.
+- **password:** A `str`'s containing the password of the user.
+- **verify:** Whether to validate the TLS certificate of a HTTPS connection. The following values are valid:
+	- A `str` containing the path to a PEM file. The remote server's certificate will be validated against that PEM.
+	- `True`: Validate the certificate against the operating system's keychain.
+	- `False`: Do not validate the certificate.
+
+##### Exceptions:
+- [`graphit.GraphitError`](https://github.com/arago/graphit-tool/wiki/Exceptions)
+- [`requests.exceptions.HTTPError`](http://docs.python-requests.org/en/master/api/#exceptions)
+- [`requests.exceptions.ConnectionError`](http://docs.python-requests.org/en/master/api/#exceptions)
+
 ## `class graphit.WSO2AuthClientCredentials`
+
+⚠️ Deprecated in HIRO 6.0 RC0 and newer.
 
 An authentication handler for [Requests](http://docs.python-requests.org/en/master/user/authentication/#new-forms-of-authentication) that implements the *Client Credentials* [OAuth2](https://oauth.net/2/) grant type for [WSO2IS](https://wso2.com/identity-and-access-management).
 
