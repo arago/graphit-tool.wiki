@@ -6,7 +6,7 @@
 
 ## `class graphit.GraphitAppAuth`
 
-An authentication handler for [Requests](http://docs.python-requests.org/en/master/user/authentication/#new-forms-of-authentication) that implements the OAuth2 *Password* [OAuth2](https://oauth.net/2/) grant type.
+An authentication handler for [Requests](http://docs.python-requests.org/en/master/user/authentication/#new-forms-of-authentication) that implements the [OAuth2](https://oauth.net/2/) *Password* grant type.
 
 ### Public API
 
