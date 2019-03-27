@@ -6,7 +6,7 @@ To install the `graphit` python module via `pip`, run:
 pip install git+https://github.com/arago/graphit-tool@library
 ```
 
-IMPORTANT: The "library" branch of graphit-tool is Python-3-Only!
+IMPORTANT: The "library" branch of graphit-tool requires Python-3.4 or newer!
 
 # API Documentation
 
