@@ -183,64 +183,41 @@ session = graphit.GraphitSession(
 )
 ```
 
-### Create and update a vertex of type `ogit/BusinessProcess/DataStore`
+### Create and update a vertex of type `ogit/Project/Project`
 
 ```python
 data = {
 	"/someAttribute": "some value"
 }
-store = session.create("ogit/BusinessProcess/DataStore", data=data)
+my_project = session.create("ogit/Project/Project", data=data)
 
 new_data = {
 	"/anotherAttribute": "another value"
 }
-session.update("/{id}".format(id=store["ogit/_id"]), data=new_data)
+session.update("/{id}".format(id=my_project["ogit/_id"]), data=new_data)
 ```
 
 ### Get a vertex from the graph:
 
 ```python
-print(store["ogit/_id"])
+print(my_project["ogit/_id"])
 ```
 > `cjkck3wm8uai9yd33iq6d5sl4`
 
 ```python
 print(session.get("/cjkck3wm8uai9yd33iq6d5sl4"))
 ```
-> `{"ogit/_id": "cjkck3wm8uai9yd33iq6d5sl4", "ogit/_type": "ogit/BusinessProcess/DataStore", "ogit/_owner": "arago.de", "ogit/_created-on": "1533475059312", "ogit/_creator": "arago.de", "ogit/_creator-app": "graphit-tool", "ogit/_graphtype": "vertex", "ogit/_is-deleted": "false", "ogit/_modified-by": "arago.de", "ogit/_modified-by-app": "graphit-tool", "ogit/_modified-on": "1533475079615", "ogit/_v": "2", "ogit/_version": "2.19.0.287", "/someAttribute": "some value", "/anotherAttribute": "another value"}`
+> `{"ogit/_id": "cjkck3wm8uai9yd33iq6d5sl4", "ogit/_type": "ogit/Project/Project", "ogit/_owner": "arago.de", "ogit/_created-on": "1533475059312", "ogit/_creator": "arago.de", "ogit/_creator-app": "graphit-tool", "ogit/_graphtype": "vertex", "ogit/_is-deleted": "false", "ogit/_modified-by": "arago.de", "ogit/_modified-by-app": "graphit-tool", "ogit/_modified-on": "1533475079615", "ogit/_v": "2", "ogit/_version": "2.19.0.287", "/someAttribute": "some value", "/anotherAttribute": "another value"}`
 
-### Run an ElasticSearch query and connect all results to the `DataStore`
+### Run an ElasticSearch query and connect all results to the `ogit/Project/Project`
 
 ```python
 # Create 10 vertices of type ogit/BusinessProcess/DataObject
 for i in range(10):
-	session.create("ogit/BusinessProcess/DataObject", data={"/Key":"<SOMETHING_UNIQUE>"})
+	session.create("ogit/Project/Milestone", data={"/Key":"<SOMETHING_UNIQUE>"})
 
-# Perform an ElasticSearchQuery that should find (only) these 10 DataObjects and iterate
-# over the results, connecting them to the DataStore with the "ogit/uses" verb
+# Perform an ElasticSearchQuery that should find (only) these 10 `ogit/Project/Milestone` vertices and iterate
+# over the results, connecting them to the `ogit/Project/Project` with the "ogit/belongs" verb
 for item in session.query('+\/Key:"<SOMETHING_UNIQUE>"', query_type="vertices"):
-	session.connect("ogit/uses", in_id=item["ogit/_id"], out_id=store["ogit/_id"])
-```
-
-### Preview: Prettier ElasticSearch Queries
-
-```python
-# Instead of
-session.query('+ogit\/_type:"ogit\/Automation\/KnowledgeItem"', query_type="vertices")
-
-# you can use the EESQuery class:
-q = graphit.EESQuery('+ogit/_type:"ogit/Automation/KnowledgeItem"')
-session.query(q)
-
-# no need for all these backslashes
-```
-
-:heavy_exclamation_mark: Please note that the query string is not passed as a list, anymore:
-
-```python
-# Before:
-EESQuery(['a querystring', 'another querystring'], operation="OR")
-
-# Now:
-EESQuery('a querystring', 'another querystring', operation="OR")
+	session.connect("ogit/belongs", in_id=my_project["ogit/_id"], out_id=item["ogit/_id"])
 ```
